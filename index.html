@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AI Paper Insight Team | 논문·글 분석 AI 직원</title>
+  <meta name="description" content="논문이나 글을 넣으면 요약, 문제점, 인사이트, 실행 제안까지 정리해주는 AI 직원 웹페이지" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="hero">
+      <nav class="top-nav" aria-label="상단 메뉴">
+        <div class="brand-mark">
+          <span class="brand-icon">AI</span>
+          <span>
+            <strong>Paper Insight Team</strong>
+            <small>AI Native Research Review Agent</small>
+          </span>
+        </div>
+        <div class="nav-links">
+          <a class="ghost-link" href="#profile">김영기 회장님 소개</a>
+          <a class="ghost-link" href="#workspace">분석하기</a>
+          <a class="ghost-link" href="#how-it-works">작동 방식</a>
+        </div>
+      </nav>
+
+      <section class="hero-grid">
+        <div>
+          <p class="eyebrow">웹서비스 + AI 직원</p>
+          <h1>논문·보고서·칼럼을 넣으면<br />요약, 문제점, 인사이트까지 뽑아주는 AI 팀</h1>
+          <p class="hero-copy">
+            긴 글을 읽고 핵심을 정리하는 <strong>요약 Agent</strong>, 허점을 찾는 <strong>비판 Agent</strong>,
+            활용 포인트를 제안하는 <strong>인사이트 Agent</strong>, 최종 보고서로 다듬는 <strong>Editor Agent</strong>가 함께 작동합니다.
+            김영기 회장님의 노경·CSR·USR·ESG·산업안전 전문성을 반영한 분석 프리셋도 포함했습니다.
+          </p>
+          <div class="hero-actions">
+            <a class="primary-link" href="#workspace">바로 분석하기</a>
+            <button class="secondary-button" id="loadSampleBtn" type="button">샘플 글 불러오기</button>
+            <button class="secondary-button" id="loadKimProfileBtn" type="button">김영기 프로필 샘플</button>
+          </div>
+        </div>
+
+        <aside class="agent-panel" aria-label="AI Agent 구성">
+          <div class="agent-card active">
+            <span>01</span>
+            <div>
+              <strong>Summarizer</strong>
+              <p>주장, 근거, 결론을 구조화</p>
+            </div>
+          </div>
+          <div class="agent-card">
+            <span>02</span>
+            <div>
+              <strong>Critical Reviewer</strong>
+              <p>논리·근거·방법론의 약점 탐지</p>
+            </div>
+          </div>
+          <div class="agent-card">
+            <span>03</span>
+            <div>
+              <strong>Insight Strategist</strong>
+              <p>실무·서비스화 아이디어 도출</p>
+            </div>
+          </div>
+          <div class="agent-card">
+            <span>04</span>
+            <div>
+              <strong>Final Editor</strong>
+              <p>홈페이지/보고서용 결과물로 정리</p>
+            </div>
+          </div>
+        </aside>
+      </section>
+    </header>
+
+    <main>
+      <section class="profile-section" id="profile">
+        <div class="section-heading profile-heading">
+          <div>
+            <p class="eyebrow">Featured Expert</p>
+            <h2>김영기 회장님 콘텐츠와 인물 이미지를 홈페이지에 함께 노출</h2>
+          </div>
+          <p>
+            업로드된 프로필과 공개 보도자료를 바탕으로, 방문자가 김영기 회장님의 전문 영역을 빠르게 이해할 수 있는 소개 섹션과 프로필 이미지를 추가했습니다.
+          </p>
+        </div>
+
+        <div class="profile-grid">
+          <article class="profile-main-card">
+            <div class="profile-name-row">
+              <figure class="profile-photo-frame">
+                <img class="profile-photo" src="./assets/kim-youngkee-profile.jpeg" alt="김영기 회장님 프로필 사진" />
+              </figure>
+              <div>
+                <p class="eyebrow">노경·CSR·USR·ESG 전문가</p>
+                <h3>김영기 회장님 <small>金榮基 · Young-Kee Kim</small></h3>
+                <span class="profile-title-pill">Featured Expert</span>
+              </div>
+            </div>
+            <p class="profile-lead">
+              김영기 회장님은 LG전자 CHO와 ㈜LG 그룹CSR총괄 부사장을 거쳐 대한산업안전협회 회장, 한국승강기안전공단 이사장,
+              산업정책연구원 원장으로 활동해 온 노경 협력·사회적 책임·산업안전·ESG 분야 전문가입니다.
+            </p>
+            <div class="tag-row" aria-label="주요 키워드">
+              <span>노경 협력</span>
+              <span>USR</span>
+              <span>CSR</span>
+              <span>ESG</span>
+              <span>산업안전</span>
+              <span>지속가능경영</span>
+            </div>
+          </article>
+
+          <article class="profile-card">
+            <h3>학력</h3>
+            <ul>
+              <li>서강대학교 경제학과 학사</li>
+              <li>Brigham Young University Marriott School of Management 경영학 석사</li>
+              <li>서울과학종합대학원대학교(aSSIST) 경영학 박사</li>
+            </ul>
+          </article>
+
+          <article class="profile-card">
+            <h3>주요 경력</h3>
+            <ul>
+              <li>LG전자㈜ CHO, 부사장</li>
+              <li>㈜LG 그룹CSR총괄, 부사장</li>
+              <li>대한산업안전협회 회장</li>
+              <li>한국승강기안전공단 이사장</li>
+              <li>산업정책연구원 원장</li>
+            </ul>
+          </article>
+
+          <article class="profile-card">
+            <h3>저서·역서</h3>
+            <ul>
+              <li>『노동조합의 사회적 책임(USR)과 조직성과』</li>
+              <li>『Union Social Responsibility』 공저</li>
+              <li>『리더십 코드』 번역</li>
+              <li>『책임의 시대』 번역</li>
+              <li>『그동안의 CSR은 왜 실패했는가』 번역</li>
+              <li>『노동과 ESG』 공저</li>
+            </ul>
+          </article>
+
+          <article class="profile-card">
+            <h3>수상·인정</h3>
+            <ul>
+              <li>Outstanding Global Leader Award</li>
+              <li>근로자의 날 은탑산업훈장</li>
+              <li>지속가능경영대상 국무총리표창</li>
+              <li>한국에서 가장 존경받는 CEO</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="profile-timeline" aria-label="김영기 관련 공개 활동">
+          <div>
+            <strong>2004</strong>
+            <p>LG전자 HR부문장으로 노경 협력과 신노사문화 정착 공로를 인정받아 근로자의 날 은탑산업훈장을 수훈했습니다.</p>
+          </div>
+          <div>
+            <strong>2010~2013</strong>
+            <p>LG전자 노조의 USR 선언과 조직성과 연구를 바탕으로 노동조합의 사회적 책임을 확산시키는 콘텐츠를 발표했습니다.</p>
+          </div>
+          <div>
+            <strong>2022~2025</strong>
+            <p>산업정책연구원에서 노사 ESG 경영 교육과 『노동과 ESG』 출간·강연을 통해 지속가능한 노사협력 모델을 제안했습니다.</p>
+          </div>
+        </div>
+
+        <p class="source-note">
+          표시 문안은 업로드된 프로필, 언론 보도, 도서 서지 정보를 바탕으로 만든 홈페이지 초안입니다.
+          공개 게시 전 최신 직함, 사진 사용권, 도서 표지 사용권, 기사 인용 범위를 확인하세요.
+        </p>
+
+        <details class="profile-sources">
+          <summary>참고자료 보기</summary>
+          <ul>
+            <li><a href="https://www.etnews.com/200404300023" target="_blank" rel="noreferrer">전자신문 · 2004 근로자의 날 은탑산업훈장 보도</a></li>
+            <li><a href="https://futurechosun.com/archives/5302" target="_blank" rel="noreferrer">더나은미래 · LG CSR 부사장 인터뷰</a></li>
+            <li><a href="https://dbr.donga.com/article/view/1201/article_no/4645" target="_blank" rel="noreferrer">DBR · USR과 조직성과 글</a></li>
+            <li><a href="https://www.ips.or.kr/01_09.php" target="_blank" rel="noreferrer">산업정책연구원 연혁 · 2021년 원장 취임</a></li>
+            <li><a href="https://www.hankyung.com/article/2022041184911" target="_blank" rel="noreferrer">한국경제 · 노사 ESG 경영 인터뷰</a></li>
+            <li><a href="https://www.newsprime.co.kr/news/article.html?no=676287" target="_blank" rel="noreferrer">프라임경제 · 『노동과 ESG』 출판기념 세미나</a></li>
+          </ul>
+        </details>
+      </section>
+
+      <section class="workspace" id="workspace">
+        <div class="section-heading">
+          <p class="eyebrow">Workspace</p>
+          <h2>분석할 논문이나 글을 입력하세요</h2>
+          <p>PDF, TXT, MD 파일을 올리거나 텍스트를 직접 붙여넣을 수 있습니다.</p>
+        </div>
+
+        <div class="workspace-grid">
+          <section class="input-card" aria-label="입력 영역">
+            <div class="form-grid two-cols">
+              <label>
+                <span>Gemini API Key</span>
+                <div class="password-row">
+                  <input id="apiKeyInput" type="password" placeholder="Google AI Studio에서 발급한 API Key" autocomplete="off" />
+                  <button id="toggleKeyBtn" class="mini-button" type="button">보기</button>
+                </div>
+                <small>수업/시연용 브라우저 입력 방식입니다. 실제 서비스 배포 시에는 서버 프록시 사용을 권장합니다.</small>
+              </label>
+
+              <label>
+                <span>모델</span>
+                <select id="modelSelect">
+                  <option value="gemini-2.5-flash" selected>Gemini 2.5 Flash · 빠른 분석</option>
+                  <option value="gemini-2.5-pro">Gemini 2.5 Pro · 정밀 분석</option>
+                  <option value="gemini-2.0-flash">Gemini 2.0 Flash · 호환 옵션</option>
+                </select>
+              </label>
+            </div>
+
+            <div class="form-grid two-cols compact-options">
+              <label class="check-row">
+                <input id="rememberKeyCheck" type="checkbox" />
+                <span>이 브라우저에 API Key 저장</span>
+              </label>
+              <label class="check-row">
+                <input id="useProxyCheck" type="checkbox" />
+                <span>서버 프록시 사용</span>
+              </label>
+            </div>
+
+            <label>
+              <span>분석 목적 / 서비스 맥락</span>
+              <input id="contextInput" type="text" value="홈페이지 방문자가 논문·글을 쉽게 이해하고, 실무 적용 아이디어까지 얻는 AI 직원 서비스" />
+            </label>
+
+            <label>
+              <span>분석 관점 프리셋</span>
+              <select id="personaSelect">
+                <option value="none" selected>기본 분석 · 특정 인물 관점 없음</option>
+                <option value="kim-framework">김영기 관점 · 노경/CSR/USR/ESG/안전 중심</option>
+                <option value="kim-homepage">김영기 홈페이지 문안 강화 · 인물 소개 연결</option>
+              </select>
+              <small>김영기 프리셋은 제공된 프로필과 공개자료 기반의 분석 맥락입니다. 실제 발언이나 입장으로 단정하지 않습니다.</small>
+            </label>
+
+            <div class="form-grid two-cols">
+              <label>
+                <span>분석 방식</span>
+                <select id="modeSelect">
+                  <option value="team" selected>AI Team 정밀 분석 · 4단계</option>
+                  <option value="quick">빠른 분석 · 1회 호출</option>
+                </select>
+              </label>
+
+              <label>
+                <span>결과 톤</span>
+                <select id="toneSelect">
+                  <option value="전문적이지만 비개발자도 이해하기 쉬운 톤" selected>쉬운 전문가 톤</option>
+                  <option value="학술 심사위원처럼 엄밀한 톤">학술 심사 톤</option>
+                  <option value="CEO 보고서처럼 간결하고 실행 중심인 톤">CEO 보고 톤</option>
+                  <option value="강의 자료처럼 친절하고 단계적인 톤">강의 자료 톤</option>
+                </select>
+              </label>
+            </div>
+
+            <label class="file-drop" for="fileInput">
+              <input id="fileInput" type="file" accept=".pdf,.txt,.md,.markdown,text/plain,application/pdf" />
+              <span class="file-icon">＋</span>
+              <strong>파일 업로드</strong>
+              <small id="fileStatus">PDF/TXT/MD 파일을 선택하세요. PDF 분석은 인터넷 연결이 필요할 수 있습니다.</small>
+            </label>
+
+            <label>
+              <span>분석할 본문</span>
+              <textarea id="sourceText" rows="14" placeholder="논문 초록, 본문, 보고서, 칼럼, 원고 등을 붙여넣으세요."></textarea>
+            </label>
+
+            <div class="button-row">
+              <button class="primary-button" id="analyzeBtn" type="button">AI Team 분석 시작</button>
+              <button class="secondary-button" id="clearBtn" type="button">초기화</button>
+            </div>
+
+            <p class="notice">
+              입력한 글 안에서 확인되지 않는 사실은 AI가 추정으로 표시하도록 설계했습니다. 중요한 의사결정에는 원문과 전문가 검토를 함께 사용하세요.
+            </p>
+          </section>
+
+          <aside class="status-card" aria-label="분석 상태">
+            <h3>진행 상태</h3>
+            <ol class="steps" id="stepsList">
+              <li data-step="0"><span></span>입력 확인</li>
+              <li data-step="1"><span></span>요약 Agent</li>
+              <li data-step="2"><span></span>비판 Agent</li>
+              <li data-step="3"><span></span>인사이트 Agent</li>
+              <li data-step="4"><span></span>최종 Editor</li>
+            </ol>
+            <div class="runtime-box">
+              <strong id="statusTitle">대기 중</strong>
+              <p id="statusMessage">글을 입력하고 분석을 시작하세요.</p>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="results-section" id="resultsSection" hidden>
+        <div class="section-heading result-heading">
+          <div>
+            <p class="eyebrow">Result</p>
+            <h2>AI 분석 결과</h2>
+          </div>
+          <div class="button-row compact">
+            <button class="secondary-button" id="copyMarkdownBtn" type="button">Markdown 복사</button>
+            <button class="secondary-button" id="downloadMarkdownBtn" type="button">보고서 다운로드</button>
+          </div>
+        </div>
+
+        <div class="result-grid">
+          <article class="result-card wide">
+            <h3>한 줄 결론</h3>
+            <p id="oneLiner" class="lead-result"></p>
+          </article>
+
+          <article class="result-card">
+            <h3>핵심 요약</h3>
+            <ul id="summaryList"></ul>
+          </article>
+
+          <article class="result-card">
+            <h3>문제점 / 리스크</h3>
+            <ul id="problemsList"></ul>
+          </article>
+
+          <article class="result-card">
+            <h3>인사이트</h3>
+            <ul id="insightsList"></ul>
+          </article>
+
+          <article class="result-card">
+            <h3>실행 아이디어</h3>
+            <ul id="actionsList"></ul>
+          </article>
+
+          <article class="result-card wide">
+            <h3>홈페이지에 넣을 수 있는 소개 문안</h3>
+            <p id="homepageCopy"></p>
+          </article>
+        </div>
+
+        <details class="raw-report" open>
+          <summary>전체 보고서 보기</summary>
+          <pre id="markdownReport"></pre>
+        </details>
+      </section>
+
+      <section class="how-section" id="how-it-works">
+        <div class="section-heading">
+          <p class="eyebrow">How it works</p>
+          <h2>이 프로젝트의 작동 구조</h2>
+        </div>
+        <div class="how-grid">
+          <div>
+            <strong>1. 입력</strong>
+            <p>사용자가 논문 PDF나 글을 넣습니다. 긴 글은 먼저 작은 묶음으로 압축 요약합니다.</p>
+          </div>
+          <div>
+            <strong>2. Agent 분업</strong>
+            <p>요약, 비판, 인사이트, 편집 역할을 나누어 하나의 AI Team처럼 분석합니다.</p>
+          </div>
+          <div>
+            <strong>3. 결과물화</strong>
+            <p>방문자가 바로 이해할 수 있는 카드형 결과와 Markdown 보고서를 생성합니다.</p>
+          </div>
+          <div>
+            <strong>4. 서비스 연결</strong>
+            <p>홈페이지에 붙이면 “논문 검토 AI 직원”이 실제로 작동하는 서비스가 됩니다.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>AI Paper Insight Team · 김영기 Profile Preset Included</p>
+      <p>API Key는 본인 브라우저 또는 서버 환경에서 직접 관리하세요.</p>
+    </footer>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
